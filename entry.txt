@@ -1,0 +1,1 @@
+Never trust a green check you haven't seen red: break it first, watch it fail, then fix it and watch it pass.
